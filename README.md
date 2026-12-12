@@ -6,6 +6,16 @@ Hi, I'm Luan. I'm a Year 12 student in the UK (A-levels in Maths, Further Maths 
 This repo is where I keep my roadmap, my home lab and my write-ups, so there's a record of what I've actually done
 and what I learned doing it.
 
+## Lab at a glance
+
+![Wazuh dashboard](lab/screenshots/01-wazuh-dashboard.png)
+
+| | |
+|---|---|
+| **Working now** | Wazuh 4.14 SIEM and a monitored Ubuntu victim, real-time file integrity monitoring on `/etc`, my own rule flagging sudoers changes as level 12 (MITRE T1548.003) |
+| **Tested** | File changes, new and deleted users, `sudo` use, package installs and a failed SSH login all show up as alerts |
+| **Next** | Install the Kali attacker, then my first full write-up: detecting an SSH brute-force attack |
+
 ## What's in here
 
 | Folder | What it is |
